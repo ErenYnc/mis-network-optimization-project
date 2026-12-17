@@ -5,7 +5,7 @@ Algorithm: Dijkstra's Algorithm
 Criterion: Minimum Transportation Cost (TL/trip)
 
            ATM                                            Route  Total Cost (TL)  Total Distance (km)
-    Maslak ATM     General_Vault -> Levent_Center -> ATM_Maslak              165                   20
+    Maslak ATM     General_Vault -> Levent_Center -> ATM_Maslak              165                     20
      Sisli ATM      General_Vault -> Levent_Center -> ATM_Sisli              170                   18
  Kagithane ATM  General_Vault -> Levent_Center -> ATM_Kagithane              175                   21
   Besiktas ATM   General_Vault -> Levent_Center -> ATM_Besiktas              180                   19
